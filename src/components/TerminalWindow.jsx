@@ -116,22 +116,22 @@ export default function TerminalWindow({ onLaunchGame }) {
         ...prev,
         { text: "Available commands:", type: "system" },
         {
-          text: "  checkin          -> Read a personal check-in message from your friend",
+          text: "  checkin -> Read a personal check-in message from your friend",
           type: "info",
         },
         {
-          text: "  brew --tea       -> Runs Python script to brew warm tea & honey",
+          text: "  brew --tea -> Runs Python script to brew warm tea & honey",
           type: "info",
         },
         {
-          text: "  git log          -> Displays gratitude commits from our sessions",
+          text: "  git log -> Displays gratitude commits from our sessions",
           type: "info",
         },
         {
-          text: "  scan --bugs      -> Launches a quick Bug Squasher mini-game",
+          text: "  scan --bugs -> Launches a quick Bug Squasher mini-game",
           type: "info",
         },
-        { text: "  clear            -> Clears terminal buffer", type: "info" },
+        { text: "  clear -> Clears terminal buffer", type: "info" },
       ]);
     } else if (
       cleanCmd === "checkin" ||
@@ -202,7 +202,7 @@ export default function TerminalWindow({ onLaunchGame }) {
       </div>
 
       {/* Terminal Output Body */}
-      <div className="p-5 font-mono text-sm h-[380px] overflow-y-auto space-y-2.5 selection:bg-cyan-500/30">
+      <div className="p-5 font-mono text-sm h-95 overflow-y-auto space-y-2.5 selection:bg-cyan-500/30">
         {logs.map((log, i) => {
           let textColor = "text-slate-300";
           if (log.type === "system") textColor = "text-cyan-400/90";
